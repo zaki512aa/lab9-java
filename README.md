@@ -6,6 +6,6 @@
 ## Сборка проекта
 
 Требуется JDK 25 и Maven.
- 
+
 ```bash
 mvn compile
